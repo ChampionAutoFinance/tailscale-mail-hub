@@ -1,0 +1,15 @@
+{
+  "name": "tailscale-mail-hub",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A self-hosted, Tailscale-only Gmail inbox, outbox, and sender dashboard.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/store.mjs && node --check src/auth.mjs && node --check src/gmail.mjs && node --check src/smtp.mjs && node --check src/env.mjs && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
